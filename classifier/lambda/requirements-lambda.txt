@@ -1,5 +1,5 @@
 # Core ML
-transformers==4.57.6
+transformers==5.5.0
 sentencepiece>=0.2.0
 sentence-transformers==5.3.0
 torch-geometric==2.7.0
